@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T02:54:54.937033+09:00",
+ "updated": "2026-11-30T04:03:05.804727+09:00",
  "therapists": [
   {
    "name": "名取りえ",
@@ -35,28 +35,6 @@
    "shop_name": "百花繚乱"
   },
   {
-   "name": "みゆ",
-   "age": 23,
-   "time": "21:30〜03:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/assets/img/light.gif",
-   "url": "https://www.esthe-ranking.jp/therapist/d4954df9-f3cd-4add-b82a-8fe004c3b094/#therapist-detail-1575668",
-   "shop_id": "er-d4954df9",
-   "shop_name": "百花繚乱"
-  },
-  {
-   "name": "雛菊",
-   "age": 24,
-   "time": "21:00〜04:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/assets/img/light.gif",
-   "url": "https://www.esthe-ranking.jp/therapist/d4954df9-f3cd-4add-b82a-8fe004c3b094/#therapist-detail-1426957",
-   "shop_id": "er-d4954df9",
-   "shop_name": "百花繚乱"
-  },
-  {
    "name": "みお",
    "age": 25,
    "time": "21:00〜05:00",
@@ -68,17 +46,6 @@
    "shop_name": "百花繚乱"
   },
   {
-   "name": "宮沢ゆうな",
-   "age": 24,
-   "time": "19:00〜05:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/assets/img/light.gif",
-   "url": "https://www.esthe-ranking.jp/therapist/78fe8bc7-ff7e-4288-b667-83b552b86b4b/#therapist-detail-1824251",
-   "shop_id": "er-78fe8bc7",
-   "shop_name": "Aroma w.Lupinus（アロマルピナス）"
-  },
-  {
    "name": "みか",
    "age": 26,
    "time": "19:00〜05:00",
@@ -88,72 +55,6 @@
    "url": "https://www.esthe-ranking.jp/therapist/d4954df9-f3cd-4add-b82a-8fe004c3b094/#therapist-detail-1639507",
    "shop_id": "er-d4954df9",
    "shop_name": "百花繚乱"
-  },
-  {
-   "name": "あゆみ",
-   "age": 24,
-   "time": "15:00〜03:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/assets/img/light.gif",
-   "url": "https://www.esthe-ranking.jp/therapist/9bf629db-dd5a-4a15-a573-c240ad857589/#therapist-detail-1323456",
-   "shop_id": "er-9bf629db",
-   "shop_name": "ポムポム 八王子・日野ルーム"
-  },
-  {
-   "name": "かりん",
-   "age": 26,
-   "time": "15:00〜03:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/assets/img/light.gif",
-   "url": "https://www.esthe-ranking.jp/therapist/a59c3fca-b132-4a64-a6ef-e89d15496886/#therapist-detail-1789312",
-   "shop_id": "er-a59c3fca",
-   "shop_name": "Private Salon 雅"
-  },
-  {
-   "name": "るな",
-   "age": 27,
-   "time": "15:00〜03:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/assets/img/light.gif",
-   "url": "https://www.esthe-ranking.jp/therapist/1e45cfc4-59aa-4704-9e46-5f0b56c21654/#therapist-detail-1193752",
-   "shop_id": "er-1e45cfc4",
-   "shop_name": "Diamond（ダイヤモンド）"
-  },
-  {
-   "name": "みらい",
-   "age": 24,
-   "time": "14:00〜04:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/assets/img/light.gif",
-   "url": "https://www.esthe-ranking.jp/therapist/1b42e2f7-d44b-42c4-bfad-723a9185aed7/#therapist-detail-1771195",
-   "shop_id": "er-1b42e2f7",
-   "shop_name": "Hangout（ハングアウト）"
-  },
-  {
-   "name": "みこ",
-   "age": 24,
-   "time": "13:00〜03:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/assets/img/light.gif",
-   "url": "https://www.esthe-ranking.jp/therapist/9bf629db-dd5a-4a15-a573-c240ad857589/#therapist-detail-1801982",
-   "shop_id": "er-9bf629db",
-   "shop_name": "ポムポム 八王子・日野ルーム"
-  },
-  {
-   "name": "ゆに",
-   "age": 24,
-   "time": "13:00〜03:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/assets/img/light.gif",
-   "url": "https://www.esthe-ranking.jp/therapist/9bf629db-dd5a-4a15-a573-c240ad857589/#therapist-detail-1655084",
-   "shop_id": "er-9bf629db",
-   "shop_name": "ポムポム 八王子・日野ルーム"
   },
   {
    "name": "沢尻かなみ",
@@ -172,32 +73,10 @@
    "time": "00:00〜05:00",
    "now": false,
    "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-0000014a64-69b93ab293960.webp",
+   "img": "https://www.esthe-ranking.jp/assets/img/light.gif",
    "url": "https://www.esthe-ranking.jp/therapist/2e240561-eeb5-47ab-b6e2-eada8b528629/#therapist-detail-1579858",
    "shop_id": "er-2e240561",
    "shop_name": "人妻ファンタジー"
-  },
-  {
-   "name": "初音ほのか",
-   "age": 24,
-   "time": "23:30〜03:30",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-0000010065-6a96e67f67b29.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/78fe8bc7-ff7e-4288-b667-83b552b86b4b/#therapist-detail-1766310",
-   "shop_id": "er-78fe8bc7",
-   "shop_name": "Aroma w.Lupinus（アロマルピナス）"
-  },
-  {
-   "name": "榎本えみり",
-   "age": 22,
-   "time": "23:30〜04:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-0000010065-6ab133a3b698e.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/78fe8bc7-ff7e-4288-b667-83b552b86b4b/#therapist-detail-1505364",
-   "shop_id": "er-78fe8bc7",
-   "shop_name": "Aroma w.Lupinus（アロマルピナス）"
   },
   {
    "name": "九条りおん",
@@ -205,7 +84,7 @@
    "time": "22:00〜05:00",
    "now": false,
    "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-0000014a64-69b4d3261c3ad.webp",
+   "img": "https://www.esthe-ranking.jp/assets/img/light.gif",
    "url": "https://www.esthe-ranking.jp/therapist/2e240561-eeb5-47ab-b6e2-eada8b528629/#therapist-detail-1579819",
    "shop_id": "er-2e240561",
    "shop_name": "人妻ファンタジー"
@@ -216,32 +95,10 @@
    "time": "21:30〜05:00",
    "now": false,
    "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-0000012546-6ae65245108ac.webp",
+   "img": "https://www.esthe-ranking.jp/assets/img/light.gif",
    "url": "https://www.esthe-ranking.jp/therapist/433d198f-9f99-435f-a7f4-e9cee86df801/#therapist-detail-1610058",
    "shop_id": "er-433d198f",
    "shop_name": "Aroma Rose（アロマローズ）"
-  },
-  {
-   "name": "一色ゆう♦︎",
-   "age": 27,
-   "time": "21:00〜03:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-000001314a-6ab256b64b468.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/05348966-bac9-43aa-83cd-59fa193cb9b3/#therapist-detail-1792667",
-   "shop_id": "er-05348966",
-   "shop_name": "トキョプラ 八王子店"
-  },
-  {
-   "name": "小笠原れん",
-   "age": 38,
-   "time": "21:00〜04:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-0000014a64-6a2f756f81492.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/2e240561-eeb5-47ab-b6e2-eada8b528629/#therapist-detail-1666297",
-   "shop_id": "er-2e240561",
-   "shop_name": "人妻ファンタジー"
   },
   {
    "name": "小泉さら",
@@ -249,7 +106,7 @@
    "time": "21:00〜05:00",
    "now": false,
    "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-0000014a64-69b4d333241ed.webp",
+   "img": "https://www.esthe-ranking.jp/assets/img/light.gif",
    "url": "https://www.esthe-ranking.jp/therapist/2e240561-eeb5-47ab-b6e2-eada8b528629/#therapist-detail-1579820",
    "shop_id": "er-2e240561",
    "shop_name": "人妻ファンタジー"
@@ -260,7 +117,7 @@
    "time": "21:00〜05:00",
    "now": false,
    "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-0000014a64-69b4ccf2323a4.webp",
+   "img": "https://www.esthe-ranking.jp/assets/img/light.gif",
    "url": "https://www.esthe-ranking.jp/therapist/2e240561-eeb5-47ab-b6e2-eada8b528629/#therapist-detail-1579680",
    "shop_id": "er-2e240561",
    "shop_name": "人妻ファンタジー"
@@ -271,87 +128,10 @@
    "time": "21:00〜05:00",
    "now": false,
    "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-0000012546-6a9a364553a50.webp",
+   "img": "https://www.esthe-ranking.jp/assets/img/light.gif",
    "url": "https://www.esthe-ranking.jp/therapist/433d198f-9f99-435f-a7f4-e9cee86df801/#therapist-detail-1685966",
    "shop_id": "er-433d198f",
    "shop_name": "Aroma Rose（アロマローズ）"
-  },
-  {
-   "name": "とむ",
-   "age": 22,
-   "time": "20:00〜03:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/assets/img/shop/no-img.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/9bf629db-dd5a-4a15-a573-c240ad857589/#therapist-detail-1853911",
-   "shop_id": "er-9bf629db",
-   "shop_name": "ポムポム 八王子・日野ルーム"
-  },
-  {
-   "name": "りょう",
-   "age": 24,
-   "time": "20:00〜03:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/assets/img/shop/no-img.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/9bf629db-dd5a-4a15-a573-c240ad857589/#therapist-detail-1853912",
-   "shop_id": "er-9bf629db",
-   "shop_name": "ポムポム 八王子・日野ルーム"
-  },
-  {
-   "name": "ゆず",
-   "age": 25,
-   "time": "20:00〜03:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-0000012e0e-68cf77ae132a4.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/9bf629db-dd5a-4a15-a573-c240ad857589/#therapist-detail-1323447",
-   "shop_id": "er-9bf629db",
-   "shop_name": "ポムポム 八王子・日野ルーム"
-  },
-  {
-   "name": "かえで",
-   "age": 27,
-   "time": "20:00〜03:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-0000012e0e-6926a94802040.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/9bf629db-dd5a-4a15-a573-c240ad857589/#therapist-detail-1474421",
-   "shop_id": "er-9bf629db",
-   "shop_name": "ポムポム 八王子・日野ルーム"
-  },
-  {
-   "name": "すみれ",
-   "age": 20,
-   "time": "20:00〜03:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-0000012e0e-6ad0cd5c6b2a5.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/9bf629db-dd5a-4a15-a573-c240ad857589/#therapist-detail-1323423",
-   "shop_id": "er-9bf629db",
-   "shop_name": "ポムポム 八王子・日野ルーム"
-  },
-  {
-   "name": "いろは",
-   "age": 28,
-   "time": "20:00〜03:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-0000012e0e-6854abcf0d3ca.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/9bf629db-dd5a-4a15-a573-c240ad857589/#therapist-detail-1323449",
-   "shop_id": "er-9bf629db",
-   "shop_name": "ポムポム 八王子・日野ルーム"
-  },
-  {
-   "name": "もか",
-   "age": 22,
-   "time": "20:00〜03:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-000001530b-6b087a0e44f95.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/a59c3fca-b132-4a64-a6ef-e89d15496886/#therapist-detail-1800959",
-   "shop_id": "er-a59c3fca",
-   "shop_name": "Private Salon 雅"
   },
   {
    "name": "あやみ",
@@ -365,26 +145,15 @@
    "shop_name": "ぐらどるスパ 八王子ルーム"
   },
   {
-   "name": "えな",
-   "age": 27,
-   "time": "19:30〜03:00",
+   "name": "宮沢ゆうな",
+   "age": 24,
+   "time": "19:00〜05:00",
    "now": false,
    "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-000001530b-6afc882d8c3b0.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/a59c3fca-b132-4a64-a6ef-e89d15496886/#therapist-detail-1846024",
-   "shop_id": "er-a59c3fca",
-   "shop_name": "Private Salon 雅"
-  },
-  {
-   "name": "れい",
-   "age": 35,
-   "time": "19:00〜03:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-000000f07f-69ee08c84f038.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/47aebd93-b1f3-4356-944b-9aedbfd62ef4/#therapist-detail-1626470",
-   "shop_id": "er-47aebd93",
-   "shop_name": "DANDY SALON（ダンディサロン）"
+   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-0000010065-6ae0b78adb7db.webp",
+   "url": "https://www.esthe-ranking.jp/therapist/78fe8bc7-ff7e-4288-b667-83b552b86b4b/#therapist-detail-1824251",
+   "shop_id": "er-78fe8bc7",
+   "shop_name": "Aroma w.Lupinus（アロマルピナス）"
   },
   {
    "name": "神谷はるか♦︎",
@@ -398,17 +167,6 @@
    "shop_name": "トキョプラ 八王子店"
   },
   {
-   "name": "本条さゆり",
-   "age": 39,
-   "time": "18:30〜04:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-0000003c18-6af023454fb46.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/27b30002-5718-4ea8-8033-aef14a9251d2/#therapist-detail-318054",
-   "shop_id": "er-27b30002",
-   "shop_name": "らんぷ 八王子店"
-  },
-  {
    "name": "ゆず",
    "age": 21,
    "time": "18:30〜05:00",
@@ -420,17 +178,6 @@
    "shop_name": "アマテラス 八王子店"
   },
   {
-   "name": "西宮あさと",
-   "age": 30,
-   "time": "18:00〜04:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-0000014a64-69b4d15011514.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/2e240561-eeb5-47ab-b6e2-eada8b528629/#therapist-detail-1579771",
-   "shop_id": "er-2e240561",
-   "shop_name": "人妻ファンタジー"
-  },
-  {
    "name": "水城ゆん",
    "age": 34,
    "time": "18:00〜05:00",
@@ -440,17 +187,6 @@
    "url": "https://www.esthe-ranking.jp/therapist/2e240561-eeb5-47ab-b6e2-eada8b528629/#therapist-detail-1579702",
    "shop_id": "er-2e240561",
    "shop_name": "人妻ファンタジー"
-  },
-  {
-   "name": "まこ",
-   "age": 24,
-   "time": "17:00〜04:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-00000154ee-6acdbb9c3d11f.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/4ce1b1c3-9133-4a71-8973-a3165b685103/#therapist-detail-1812126",
-   "shop_id": "er-4ce1b1c3",
-   "shop_name": "Aroma Rain（アロマレイン）"
   },
   {
    "name": "せりな",
@@ -473,28 +209,6 @@
    "url": "https://www.esthe-ranking.jp/therapist/4ce1b1c3-9133-4a71-8973-a3165b685103/#therapist-detail-1763068",
    "shop_id": "er-4ce1b1c3",
    "shop_name": "Aroma Rain（アロマレイン）"
-  },
-  {
-   "name": "いちか",
-   "age": 22,
-   "time": "15:00〜03:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-000000f888-6b068929197dd.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/b30bd4db-d6af-4282-b365-d5cbe1db6b90/#therapist-detail-1141364",
-   "shop_id": "er-b30bd4db",
-   "shop_name": "ぐらどるスパ 八王子ルーム"
-  },
-  {
-   "name": "もか",
-   "age": 21,
-   "time": "15:00〜03:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-000000f888-6af6685bb8ace.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/b30bd4db-d6af-4282-b365-d5cbe1db6b90/#therapist-detail-1032564",
-   "shop_id": "er-b30bd4db",
-   "shop_name": "ぐらどるスパ 八王子ルーム"
   },
   {
    "name": "ベリー",
@@ -541,17 +255,6 @@
    "shop_name": "ぐらどるスパ 八王子ルーム"
   },
   {
-   "name": "かな",
-   "age": 23,
-   "time": "14:00〜04:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-000001553f-6a9ea4e008976.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/1b42e2f7-d44b-42c4-bfad-723a9185aed7/#therapist-detail-1779759",
-   "shop_id": "er-1b42e2f7",
-   "shop_name": "Hangout（ハングアウト）"
-  },
-  {
    "name": "はる",
    "age": 21,
    "time": "14:00〜04:30",
@@ -568,7 +271,7 @@
    "time": "13:00〜05:00",
    "now": false,
    "state": "",
-   "img": "https://www.esthe-ranking.jp/assets/img/light.gif",
+   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-0000014a64-6afa7f209641a.webp",
    "url": "https://www.esthe-ranking.jp/therapist/2e240561-eeb5-47ab-b6e2-eada8b528629/#therapist-detail-1848374",
    "shop_id": "er-2e240561",
    "shop_name": "人妻ファンタジー"
@@ -616,61 +319,6 @@
    "url": "https://www.esthe-ranking.jp/therapist/b30bd4db-d6af-4282-b365-d5cbe1db6b90/#therapist-detail-1541433",
    "shop_id": "er-b30bd4db",
    "shop_name": "ぐらどるスパ 八王子ルーム"
-  },
-  {
-   "name": "ゆの",
-   "age": 26,
-   "time": "12:00〜03:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-0000012546-6a16df8fdbffc.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/433d198f-9f99-435f-a7f4-e9cee86df801/#therapist-detail-1250222",
-   "shop_id": "er-433d198f",
-   "shop_name": "Aroma Rose（アロマローズ）"
-  },
-  {
-   "name": "りる",
-   "age": 22,
-   "time": "12:00〜03:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-000000b275-698c8d7520b7d.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/f56b46b7-2e7e-481b-b0fa-501c37f07f55/#therapist-detail-1216804",
-   "shop_id": "er-f56b46b7",
-   "shop_name": "ワンフィーリング 八王子ルーム"
-  },
-  {
-   "name": "なな",
-   "age": 20,
-   "time": "12:00〜03:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-000000f888-6b0714327266d.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/b30bd4db-d6af-4282-b365-d5cbe1db6b90/#therapist-detail-1832701",
-   "shop_id": "er-b30bd4db",
-   "shop_name": "ぐらどるスパ 八王子ルーム"
-  },
-  {
-   "name": "りょう",
-   "age": 26,
-   "time": "12:00〜03:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-000000f888-6875f036e2964.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/b30bd4db-d6af-4282-b365-d5cbe1db6b90/#therapist-detail-1161591",
-   "shop_id": "er-b30bd4db",
-   "shop_name": "ぐらどるスパ 八王子ルーム"
-  },
-  {
-   "name": "ゆず",
-   "age": 23,
-   "time": "12:00〜03:30",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-000001553f-6ad5db2f2f0d8.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/1b42e2f7-d44b-42c4-bfad-723a9185aed7/#therapist-detail-1820122",
-   "shop_id": "er-1b42e2f7",
-   "shop_name": "Hangout（ハングアウト）"
   },
   {
    "name": "みらの",
@@ -744,7 +392,7 @@
    "time": "12:00〜05:00",
    "now": false,
    "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-000000f888-68c90c4c14572.webp",
+   "img": "https://www.esthe-ranking.jp/assets/img/light.gif",
    "url": "https://www.esthe-ranking.jp/therapist/b30bd4db-d6af-4282-b365-d5cbe1db6b90/#therapist-detail-1405422",
    "shop_id": "er-b30bd4db",
    "shop_name": "ぐらどるスパ 八王子ルーム"
@@ -755,7 +403,7 @@
    "time": "12:00〜05:00",
    "now": false,
    "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-000000f888-69cc10c4ec8f0.webp",
+   "img": "https://www.esthe-ranking.jp/assets/img/light.gif",
    "url": "https://www.esthe-ranking.jp/therapist/b30bd4db-d6af-4282-b365-d5cbe1db6b90/#therapist-detail-1554862",
    "shop_id": "er-b30bd4db",
    "shop_name": "ぐらどるスパ 八王子ルーム"
@@ -766,7 +414,7 @@
    "time": "12:00〜05:00",
    "now": false,
    "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-000000f888-6aa8ee84d404b.webp",
+   "img": "https://www.esthe-ranking.jp/assets/img/light.gif",
    "url": "https://www.esthe-ranking.jp/therapist/b30bd4db-d6af-4282-b365-d5cbe1db6b90/#therapist-detail-1127438",
    "shop_id": "er-b30bd4db",
    "shop_name": "ぐらどるスパ 八王子ルーム"
@@ -777,7 +425,7 @@
    "time": "12:00〜05:00",
    "now": false,
    "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-000000f888-69f4167611545.webp",
+   "img": "https://www.esthe-ranking.jp/assets/img/light.gif",
    "url": "https://www.esthe-ranking.jp/therapist/b30bd4db-d6af-4282-b365-d5cbe1db6b90/#therapist-detail-1208203",
    "shop_id": "er-b30bd4db",
    "shop_name": "ぐらどるスパ 八王子ルーム"
@@ -788,7 +436,7 @@
    "time": "11:00〜05:00",
    "now": false,
    "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-0000014a64-69b4d0c32b48e.webp",
+   "img": "https://www.esthe-ranking.jp/assets/img/light.gif",
    "url": "https://www.esthe-ranking.jp/therapist/2e240561-eeb5-47ab-b6e2-eada8b528629/#therapist-detail-1579759",
    "shop_id": "er-2e240561",
    "shop_name": "人妻ファンタジー"
@@ -981,6 +629,17 @@
    "shop_name": "アマテラス 八王子店"
   },
   {
+   "name": "みらい",
+   "age": 24,
+   "time": "",
+   "now": false,
+   "state": "",
+   "img": "https://www.esthe-ranking.jp/uploads/recommend/girl-0001b06bb-6aa79042bd329.webp",
+   "url": "https://www.esthe-ranking.jp/therapist/1b42e2f7-d44b-42c4-bfad-723a9185aed7/#therapist-detail-1771195",
+   "shop_id": "er-1b42e2f7",
+   "shop_name": "Hangout（ハングアウト）"
+  },
+  {
    "name": "AMI",
    "age": 25,
    "time": "",
@@ -1001,6 +660,17 @@
    "url": "https://www.esthe-ranking.jp/therapist/27b30002-5718-4ea8-8033-aef14a9251d2/#therapist-detail-392965",
    "shop_id": "er-27b30002",
    "shop_name": "らんぷ 八王子店"
+  },
+  {
+   "name": "榎本えみり",
+   "age": 22,
+   "time": "",
+   "now": false,
+   "state": "",
+   "img": "https://www.esthe-ranking.jp/uploads/recommend/girl-00016f854-6aab5498db77e.webp",
+   "url": "https://www.esthe-ranking.jp/therapist/78fe8bc7-ff7e-4288-b667-83b552b86b4b/#therapist-detail-1505364",
+   "shop_id": "er-78fe8bc7",
+   "shop_name": "Aroma w.Lupinus（アロマルピナス）"
   },
   {
    "name": "工藤ともみ",
@@ -1058,23 +728,12 @@
    "shop_name": "熟女スパ 熟れた果実 立川ルーム"
   },
   {
-   "name": "体験ちゃん♡",
-   "age": 20,
-   "time": "20:00〜04:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/assets/img/shop/no-img.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/f8e30207-6550-4b0c-bb6d-f8b45acbf563/#therapist-detail-1275874",
-   "shop_id": "er-f8e30207",
-   "shop_name": "おうちでSPA"
-  },
-  {
    "name": "みな",
    "age": 24,
    "time": "20:00〜05:00",
    "now": false,
    "state": "",
-   "img": "https://www.esthe-ranking.jp/assets/img/light.gif",
+   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-0000007254-69767c1350279.webp",
    "url": "https://www.esthe-ranking.jp/therapist/707ebed3-402c-4f79-ae5d-84e1b3f4d9cc/#therapist-detail-1524368",
    "shop_id": "er-707ebed3",
    "shop_name": "CREST SPA（クレストスパ）立川店"
@@ -1085,21 +744,10 @@
    "time": "19:00〜05:00",
    "now": false,
    "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-0000015440-6acd695d096ba.webp",
+   "img": "https://www.esthe-ranking.jp/assets/img/light.gif",
    "url": "https://www.esthe-ranking.jp/therapist/81f3047d-08de-4e55-bc12-7a83b7885e66/#therapist-detail-1813074",
    "shop_id": "er-81f3047d",
    "shop_name": "立川メンズエステダイヤモンド"
-  },
-  {
-   "name": "ふわり♡",
-   "age": 21,
-   "time": "18:00〜04:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-000001234b-6af15b994a5aa.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/f8e30207-6550-4b0c-bb6d-f8b45acbf563/#therapist-detail-1843321",
-   "shop_id": "er-f8e30207",
-   "shop_name": "おうちでSPA"
   },
   {
    "name": "御影あん",
@@ -1151,7 +799,7 @@
    "time": "22:00〜05:00",
    "now": false,
    "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-000001460b-699d85785eb65.webp",
+   "img": "https://www.esthe-ranking.jp/assets/img/light.gif",
    "url": "https://www.esthe-ranking.jp/therapist/54c34f3d-465d-4c3a-9cfa-78f9e1fd5627/#therapist-detail-1540007",
    "shop_id": "er-54c34f3d",
    "shop_name": "人妻コレクション"
@@ -1162,7 +810,7 @@
    "time": "22:00〜05:00",
    "now": false,
    "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-0000016376-6b0527d215368.webp",
+   "img": "https://www.esthe-ranking.jp/assets/img/light.gif",
    "url": "https://www.esthe-ranking.jp/therapist/6e368251-a105-4cd2-b249-bdd70f66012e/#therapist-detail-1843015",
    "shop_id": "er-6e368251",
    "shop_name": "小悪魔Spa Tokyo 立川ルーム"
@@ -1173,21 +821,10 @@
    "time": "22:00〜05:00",
    "now": false,
    "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-0000016376-6af12ca826bcd.webp",
+   "img": "https://www.esthe-ranking.jp/assets/img/light.gif",
    "url": "https://www.esthe-ranking.jp/therapist/6e368251-a105-4cd2-b249-bdd70f66012e/#therapist-detail-1843067",
    "shop_id": "er-6e368251",
    "shop_name": "小悪魔Spa Tokyo 立川ルーム"
-  },
-  {
-   "name": "小笠原れん",
-   "age": 38,
-   "time": "21:00〜04:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-000001460b-6a2f756ce104e.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/54c34f3d-465d-4c3a-9cfa-78f9e1fd5627/#therapist-detail-1666296",
-   "shop_id": "er-54c34f3d",
-   "shop_name": "人妻コレクション"
   },
   {
    "name": "なずな",
@@ -1234,17 +871,6 @@
    "shop_name": "小悪魔Spa Tokyo 立川ルーム"
   },
   {
-   "name": "ゆづき",
-   "age": 22,
-   "time": "20:00〜03:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-0000009870-6ae1cfbe4f26d.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/b0ba0fee-d444-4f00-80eb-28bc97265648/#therapist-detail-1828949",
-   "shop_id": "er-b0ba0fee",
-   "shop_name": "Calla（カラー）"
-  },
-  {
    "name": "すず",
    "age": 23,
    "time": "20:00〜05:00",
@@ -1289,17 +915,6 @@
    "shop_name": "MORGANITE～モルガナイト～"
   },
   {
-   "name": "如月あらな",
-   "age": 33,
-   "time": "19:00〜03:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/assets/img/light.gif",
-   "url": "https://www.esthe-ranking.jp/therapist/742d10e5-8aa0-43fa-80a5-3b0fb50574e4/#therapist-detail-1720961",
-   "shop_id": "er-742d10e5",
-   "shop_name": "enchant（エンチャント）"
-  },
-  {
    "name": "まどか",
    "age": 31,
    "time": "19:00〜05:00",
@@ -1316,21 +931,10 @@
    "time": "19:00〜05:00",
    "now": false,
    "state": "",
-   "img": "https://www.esthe-ranking.jp/assets/img/light.gif",
+   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-0000016376-6af12cab9a44c.webp",
    "url": "https://www.esthe-ranking.jp/therapist/6e368251-a105-4cd2-b249-bdd70f66012e/#therapist-detail-1843123",
    "shop_id": "er-6e368251",
    "shop_name": "小悪魔Spa Tokyo 立川ルーム"
-  },
-  {
-   "name": "西宮あさと",
-   "age": 30,
-   "time": "18:00〜04:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-000001460b-699d848b523dc.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/54c34f3d-465d-4c3a-9cfa-78f9e1fd5627/#therapist-detail-1540125",
-   "shop_id": "er-54c34f3d",
-   "shop_name": "人妻コレクション"
   },
   {
    "name": "水城ゆん",
@@ -1377,28 +981,6 @@
    "shop_name": "VIEAS（ヴィアス）立川メンズエステ"
   },
   {
-   "name": "さつき",
-   "age": 20,
-   "time": "15:00〜03:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/assets/img/shop/no-img.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/6e368251-a105-4cd2-b249-bdd70f66012e/#therapist-detail-1843144",
-   "shop_id": "er-6e368251",
-   "shop_name": "小悪魔Spa Tokyo 立川ルーム"
-  },
-  {
-   "name": "真田さな",
-   "age": 22,
-   "time": "15:00〜04:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-0000016376-6af12ca20f12e.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/6e368251-a105-4cd2-b249-bdd70f66012e/#therapist-detail-1842956",
-   "shop_id": "er-6e368251",
-   "shop_name": "小悪魔Spa Tokyo 立川ルーム"
-  },
-  {
    "name": "らん",
    "age": 19,
    "time": "15:00〜05:00",
@@ -1421,39 +1003,6 @@
    "shop_name": "小悪魔Spa Tokyo 立川ルーム"
   },
   {
-   "name": "かりん",
-   "age": 24,
-   "time": "14:00〜04:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-00000127ec-6ade2564bedff.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/edd92995-d503-40e2-8ad8-2d934a641fcd/#therapist-detail-1805827",
-   "shop_id": "er-edd92995",
-   "shop_name": "道のエステ"
-  },
-  {
-   "name": "まりぃ",
-   "age": 25,
-   "time": "14:00〜04:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/assets/img/light.gif",
-   "url": "https://www.esthe-ranking.jp/therapist/edd92995-d503-40e2-8ad8-2d934a641fcd/#therapist-detail-1825435",
-   "shop_id": "er-edd92995",
-   "shop_name": "道のエステ"
-  },
-  {
-   "name": "あやめ",
-   "age": 22,
-   "time": "13:00〜03:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/assets/img/light.gif",
-   "url": "https://www.esthe-ranking.jp/therapist/edd92995-d503-40e2-8ad8-2d934a641fcd/#therapist-detail-1863895",
-   "shop_id": "er-edd92995",
-   "shop_name": "道のエステ"
-  },
-  {
    "name": "小松そら",
    "age": 30,
    "time": "13:00〜05:00",
@@ -1472,17 +1021,6 @@
    "state": "",
    "img": "https://www.esthe-ranking.jp/uploads/webp/girl-0000016376-6af12ca869353.webp",
    "url": "https://www.esthe-ranking.jp/therapist/6e368251-a105-4cd2-b249-bdd70f66012e/#therapist-detail-1843071",
-   "shop_id": "er-6e368251",
-   "shop_name": "小悪魔Spa Tokyo 立川ルーム"
-  },
-  {
-   "name": "白石めい",
-   "age": 20,
-   "time": "12:00〜04:00",
-   "now": false,
-   "state": "",
-   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-0000016376-6af12caa34c6b.webp",
-   "url": "https://www.esthe-ranking.jp/therapist/6e368251-a105-4cd2-b249-bdd70f66012e/#therapist-detail-1843099",
    "shop_id": "er-6e368251",
    "shop_name": "小悪魔Spa Tokyo 立川ルーム"
   },
@@ -1602,7 +1140,7 @@
    "time": "19:30〜05:00",
    "now": false,
    "state": "",
-   "img": "https://www.esthe-ranking.jp/assets/img/light.gif",
+   "img": "https://www.esthe-ranking.jp/uploads/webp/girl-0000003686-6a8d03c8b619f.webp",
    "url": "https://www.esthe-ranking.jp/therapist/2794046c-a910-4363-b495-49ca20fd6222/#therapist-detail-1764129",
    "shop_id": "er-2794046c",
    "shop_name": "らんぷ 立川店"
