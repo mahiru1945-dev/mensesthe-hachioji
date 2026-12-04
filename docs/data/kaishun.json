@@ -1161,7 +1161,7 @@
   "name": "Mrs. Dandy",
   "type": "回春エステ",
   "station": "都内から派遣",
-  "hours": "11:00～5:00",
+  "hours": "11:00～翌5:00",
   "price": "60分15,000円～",
   "phone": "03-6456-4155",
   "hp": "https://m-dandy.com/ginza_dandy/",
@@ -1759,7 +1759,7 @@
   "fail_count": 0,
   "last_check": "2026-12-04",
   "last_ok": "2026-12-04",
-  "http": "タイムアウト",
+  "http": "HTTP 200",
   "first_seen": "2026-11-22",
   "last_listed": "2026-12-04",
   "pages": {
@@ -2345,7 +2345,7 @@
   "type": "回春エステ",
   "station": "都内から派遣",
   "hours": "11:00～翌5:00",
-  "price": "90分18,000円～",
+  "price": "70分21,000円～",
   "phone": "03-3843-9880",
   "hp": "https://tokyo-spa-ouja.com/",
   "er": "",
@@ -2470,8 +2470,8 @@
    "date": "2026-12-04",
    "ok": true,
    "gate": true,
-   "title": "OneMore奥様│東京蒲田店",
-   "final": "http://www.onemore-kamata.com/",
+   "title": "トップページ│OneMore奥様蒲田店",
+   "final": "http://www.onemore-kamata.com/top",
    "why": "",
    "shot_hp": "http://www.onemore-kamata.com/"
   },
@@ -2533,7 +2533,7 @@
   "type": "回春エステ",
   "station": "都内から派遣",
   "hours": "12:00～翌5:00",
-  "price": "60分16,999円～",
+  "price": "70分15,999円～",
   "phone": "03-6914-2957",
   "hp": "https://www.nureruesute.com/",
   "er": "",
@@ -2979,8 +2979,9 @@
   "local": false,
   "hp_tried": "2026-11-22",
   "tags": [
-   "密着",
-   "フェザータッチ"
+   "マイクロビキニ",
+   "コスプレ",
+   "密着"
   ],
   "browse": {
    "date": "2026-12-04",
@@ -3221,13 +3222,13 @@
    "ランキングデリ"
   ],
   "note": "新着",
-  "status": "要確認",
+  "status": "営業中",
   "fail_count": 0,
   "last_check": "2026-12-04",
-  "last_ok": null,
-  "http": "HTTP 403",
+  "last_ok": "2026-12-04",
+  "http": "HTTP 200",
   "first_seen": "2026-11-22",
-  "last_listed": "2026-12-01",
+  "last_listed": "2026-12-04",
   "pages": {
    "ランキングデリ": "https://ranking-deli.jp/tokyo/area28/style2/4768/"
   },
@@ -3239,11 +3240,12 @@
   "hp_tried": "2026-11-22",
   "browse": {
    "date": "2026-12-04",
-   "ok": false,
+   "ok": true,
    "gate": false,
-   "title": "アクセスが制限されています",
-   "final": "http://www.massage-no1.jp/shop/84/1/",
-   "why": "HTTP 403"
+   "title": "出張マッサージ委員会・東京｜本日の受付状況・即予約・リクエスト出勤",
+   "final": "https://www.massage-no1.jp/tokyo/",
+   "why": "",
+   "shot_hp": "http://www.massage-no1.jp/shop/84/1/"
   },
   "tags": []
  },
@@ -3315,7 +3317,7 @@
   "last_ok": "2026-12-04",
   "http": "HTTP 200",
   "first_seen": "2026-11-23",
-  "last_listed": "2026-12-03",
+  "last_listed": "2026-12-04",
   "pages": {
    "ランキングデリ": "https://ranking-deli.jp/tokyo/area28/style5/14384/"
   },
@@ -3540,7 +3542,7 @@
   "last_ok": "2026-12-04",
   "http": "HTTP 200",
   "first_seen": "2026-11-28",
-  "last_listed": "2026-11-30",
+  "last_listed": "2026-12-04",
   "pages": {
    "ランキングデリ": "https://ranking-deli.jp/tokyo/area31/style4/39510/"
   },
