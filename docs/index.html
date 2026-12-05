@@ -214,6 +214,22 @@ dialog#girl::backdrop{background:rgba(8,4,14,.6);backdrop-filter:blur(3px)}
 .pager button:disabled{opacity:.35;cursor:default}
 .pager .gap{color:var(--muted);padding:0 2px}
 .pager .info{flex-basis:100%;text-align:center;font-size:.78rem;color:var(--muted);font-family:var(--f-mono)}
+/* 利用済み・お気に入り */
+.ic.used{font-size:.72rem;font-weight:800}
+.ic.used.on{background:linear-gradient(135deg,#8a5cf6,#c2416a);color:#fff}
+.shop.t-used{box-shadow:0 0 0 2px #a77bf3,0 12px 30px rgba(138,92,246,.28),var(--shadow)}
+.shop.t-fav{box-shadow:0 0 0 2px #f5b301,0 12px 30px rgba(245,179,1,.22),var(--shadow)}
+.ribbon{position:absolute;z-index:2;top:12px;left:-1px;padding:3px 12px 3px 14px;border-radius:0 999px 999px 0;font-size:.7rem;font-weight:800;color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.ribbon.used{background:linear-gradient(90deg,#8a5cf6,#c2416a)}
+.ribbon.fav{background:#f5b301;color:#3a2500}
+.shop:has(.ribbon) .no{margin-top:18px}
+.star.used{background:linear-gradient(135deg,#8a5cf6,#c2416a);color:#fff;font-size:.66rem;font-weight:800;padding:2px 6px;border-radius:999px;text-shadow:none}
+.card.t-used{box-shadow:0 0 0 2px #a77bf3,var(--shadow)}
+.card.t-fav{box-shadow:0 0 0 2px #f5b301,var(--shadow)}
+.tag.usedtag{background:linear-gradient(90deg,#8a5cf6,#c2416a);color:#fff}
+.tag.favtag{background:#f5b301;color:#3a2500}
+.btn.usedbtn{border:2px solid #a77bf3;color:#8a5cf6}
+.btn.usedbtn.on{background:linear-gradient(135deg,#8a5cf6,#c2416a);color:#fff;border-color:transparent}
 /* tag view */
 .tagview{padding:14px 0 40px;display:grid;gap:14px}
 .tagview section{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:var(--shadow)}
@@ -253,7 +269,7 @@ footer{font-size:.74rem;color:var(--muted);padding-bottom:max(30px,env(safe-area
   <select id="avail" aria-label="出勤の絞り込み" hidden><option value="now">今入れる子</option><option value="soon">これから入れる子も</option><option value="all">本日出勤の全員</option></select>
   <label class="tog"><input type="checkbox" id="hideClosed" checked>閉店を隠す</label>
   <label class="tog"><input type="checkbox" id="onlyAlert">注意ありのみ</label>
-  <label class="tog"><input type="checkbox" id="onlyFav">★ お気に入り</label>
+  <label class="tog"><input type="checkbox" id="onlyFav">★ 利用済み・お気に入り</label>
   <label class="tog"><input type="checkbox" id="showHidden">非表示も表示</label>
   <label class="tog" id="localWrap" hidden><input type="checkbox" id="onlyLocal" checked>八王子・立川発のみ</label>
   </div>
@@ -281,6 +297,14 @@ const HUES=[340,12,28,200,218,262,286,168,188,312,350,232];
 let OFF=[],HIST={},GIRLS={},SHOP_BY={};
 const ST={get(k){try{return new Set(JSON.parse(localStorage.getItem("me:"+k)||"[]"))}catch(e){return new Set()}},set(k,v){try{localStorage.setItem("me:"+k,JSON.stringify([...v]))}catch(e){}}};
 const FAV={shop:ST.get("fav-shop"),girl:ST.get("fav-girl")},HID={shop:ST.get("hid-shop"),girl:ST.get("hid-girl"),tag:ST.get("hid-tag")};
+// 利用済み: お気に入りより上の段階。キー→利用日
+const UM={get(k){try{return JSON.parse(localStorage.getItem("me:"+k)||"{}")||{}}catch(e){return{}}},set(k,v){try{localStorage.setItem("me:"+k,JSON.stringify(v))}catch(e){}}};
+const USED={shop:UM.get("used-shop"),girl:UM.get("used-girl")};
+function flipUsed(kind,key){if(USED[kind][key])delete USED[kind][key];else USED[kind][key]=new Date(Date.now()+9*3600e3).toISOString().slice(0,10);UM.set("used-"+kind,USED[kind])}
+const md=d=>d?`${+d.slice(5,7)}/${+d.slice(8,10)}`:"";
+function tierS(s){if(USED.shop[s.id])return 2;const g=byShop[s.id]||[];if(g.some(t=>USED.girl[gk(t)]))return 2;if(FAV.shop.has(s.id)||g.some(t=>FAV.girl.has(gk(t))))return 1;return 0}
+function tierG(t){return USED.girl[gk(t)]?2:FAV.girl.has(gk(t))?1:0}
+function girlMark(t){return USED.girl[gk(t)]?'<span class="star used" title="利用済み">済</span>':FAV.girl.has(gk(t))?'<span class="star">★</span>':""}
 function flip(map,store,kind,key){map[kind].has(key)?map[kind].delete(key):map[kind].add(key);ST.set(store+"-"+kind,map[kind])}
 const gk=t=>t.shop_id+"|"+t.name;
 // ---- GitHub連携: 非表示のお店を config/skip.json に保存し、巡回から外す
@@ -327,7 +351,7 @@ function photo(src,alt){return src?`<img class="ph" src="${esc(src)}" alt="${esc
 function filters(){return{fav:$("#onlyFav").checked,showHid:$("#showHidden").checked,local:GENRE==="kaishun"&&$("#onlyLocal").checked,area:$("#area").value,q:$("#q").value.trim().toLowerCase(),ty:$("#type").value,hide:$("#hideClosed").checked,tag:$("#tag").value,alert:$("#onlyAlert").checked}}
 function shopOk(s,f){
   if(!f.showHid&&shopHidden(s))return false;
-  if(f.fav&&!FAV.shop.has(s.id)&&!(byShop[s.id]||[]).some(t=>FAV.girl.has(gk(t))))return false;
+  if(f.fav&&!tierS(s))return false;
   if(f.hide&&s.status==="閉店")return false;
   if(f.local&&!s.local)return false;
   if(f.area&&(s.area||"八王子")!==f.area)return false;
@@ -341,7 +365,7 @@ function renderShops(){
   let rows=SHOPS.filter(s=>shopOk(s,f)&&(!f.q||(s.name+s.station+s.phone+(byShop[s.id]||[]).map(t=>t.name).join("")).toLowerCase().includes(f.q)));
   const tcount=s=>(byShop[s.id]||[]).length||s.today||0;
   const by={src:(a,b)=>b.src.length-a.src.length||tcount(b)-tcount(a),today:(a,b)=>tcount(b)-tcount(a)||b.src.length-a.src.length,rev:(a,b)=>(b.rev||0)-(a.rev||0),cheap:(a,b)=>yen(a.price)-yen(b.price),name:(a,b)=>a.name.localeCompare(b.name,"ja")};
-  rows.sort(by[so]);
+  rows.sort((a,b)=>tierS(b)-tierS(a)||by[so](a,b));
   // ページ分け
   const per=+$("#per").value,total=rows.length,pages=per?Math.max(1,Math.ceil(total/per)):1;
   PAGE=Math.min(Math.max(1,PAGE),pages);
@@ -361,10 +385,11 @@ function renderShops(){
       s.go?`<a href="${esc(s.go)}" ${ext}>${IC.chat}口コミ${s.rev?` ${s.rev}件`:""}</a>`:"",
       s.er?`<a href="${esc(s.er)}" ${ext}>${IC.link}エステ魂</a>`:"",
     ].join("");
-    const isF=FAV.shop.has(s.id),isH=shopHidden(s);
+    const isF=FAV.shop.has(s.id),isH=shopHidden(s),usedD=USED.shop[s.id],tier=tierS(s);
     const hue=HUES[[...s.id].reduce((a,c)=>(a*31+c.charCodeAt(0))>>>0,7)%HUES.length];
-    const visTh=th.filter(t=>$("#showHidden").checked||!HID.girl.has(gk(t)));
-    return `<li class="shop${s.status==="閉店"?" closed":""}${isH?" is-hidden":""}" style="--h:${hue}">
+    const visTh=th.filter(t=>$("#showHidden").checked||!HID.girl.has(gk(t))).sort((x,y)=>tierG(y)-tierG(x));
+    return `<li class="shop${s.status==="閉店"?" closed":""}${isH?" is-hidden":""}${tier===2?" t-used":tier===1?" t-fav":""}" style="--h:${hue}">
+      ${tier===2?`<span class="ribbon used">${usedD?"利用済み "+md(usedD):"利用した子がいる店"}</span>`:tier===1?'<span class="ribbon fav">★ お気に入り</span>':""}
       <div class="head">
         <div class="hl">
           <span class="no">No.${from+idx+1}</span>
@@ -372,7 +397,7 @@ function renderShops(){
           <div class="pills">${statusTag(s)}${areaTag(s)}${typeTag(s.type)}${s.note==="新着"?'<span class="tag ok">新着</span>':""}</div>
         </div>
         ${shot?`<a class="thumb" href="${esc(s.hp)}" ${ext} title="公式HP（${esc(s.browse.date)}時点）"><img src="shots/${esc(s.id)}.jpg" alt="${esc(s.name)} の公式HP" loading="lazy" onerror="this.parentNode.remove()"></a>`:""}
-        <div class="acts"><button class="ic${isF?" on":""}" data-act="fav-shop" data-key="${esc(s.id)}" aria-pressed="${isF}" title="お気に入り" aria-label="お気に入り">★</button><button class="ic hid${HID.shop.has(s.id)?" on":""}" data-act="hid-shop" data-key="${esc(s.id)}" aria-pressed="${HID.shop.has(s.id)}" title="このお店を非表示" aria-label="非表示">${IC.eyeoff}</button></div>
+        <div class="acts"><button class="ic used${usedD?" on":""}" data-act="used-shop" data-key="${esc(s.id)}" aria-pressed="${!!usedD}" title="利用した" aria-label="利用した">済</button><button class="ic${isF?" on":""}" data-act="fav-shop" data-key="${esc(s.id)}" aria-pressed="${isF}" title="お気に入り" aria-label="お気に入り">★</button><button class="ic hid${HID.shop.has(s.id)?" on":""}" data-act="hid-shop" data-key="${esc(s.id)}" aria-pressed="${HID.shop.has(s.id)}" title="このお店を非表示" aria-label="非表示">${IC.eyeoff}</button></div>
       </div>
       <div class="body">
         ${isH?`<div class="hidnote">非表示にしたお店です（${HID.shop.has(s.id)?"お店を非表示":"苦手なタグ「"+esc((s.tags||[]).filter(t=>HID.tag.has(t)).join("・"))+"」"}）</div>`:""}
@@ -389,7 +414,7 @@ function renderShops(){
           ${s.hp?`<a class="pill hp" href="${esc(s.hp)}" ${ext}>${IC.globe}公式HP</a>`:""}
           ${s.hp_schedule?`<a class="pill hp" href="${esc(s.hp_schedule)}" ${ext}>${IC.cal}公式の出勤表</a>`:""}
         </div>
-        ${visTh.length?`<div class="strip">${visTh.map(t=>{const a=avail(t);return `<button class="mini${a.k==="ended"||HID.girl.has(gk(t))?" dim":""}${a.k==="now"?" live":""}" title="${esc(a.label)}" data-girl="${esc(gk(t))}">${photo(t.img,t.name)}${FAV.girl.has(gk(t))?'<span class="star">★</span>':""}<span>${esc(t.name)}(${t.age})</span><span class="tm">${esc(t.time||a.label)}</span></button>`}).join("")}</div>`:""}
+        ${visTh.length?`<div class="strip">${visTh.map(t=>{const a=avail(t);return `<button class="mini${a.k==="ended"||HID.girl.has(gk(t))?" dim":""}${a.k==="now"?" live":""}" title="${esc(a.label)}" data-girl="${esc(gk(t))}">${photo(t.img,t.name)}${girlMark(t)}<span>${esc(t.name)}(${t.age})</span><span class="tm">${esc(t.time||a.label)}</span></button>`}).join("")}</div>`:""}
         ${alerts(s)}
         ${chips?`<div class="chips">${chips}</div>`:""}
         ${reviews(s)}
@@ -424,14 +449,14 @@ function renderToday(){
   const shopById=Object.fromEntries(SHOPS.map(s=>[s.id,s]));
   let rows=THER.filter(t=>{const s=shopById[t.shop_id];if(s&&!shopOk(s,{...f,fav:false}))return false;
     if(!f.showHid&&HID.girl.has(gk(t)))return false;
-    if(f.fav&&!FAV.girl.has(gk(t))&&!FAV.shop.has(t.shop_id))return false;
+    if(f.fav&&!tierG(t)&&!FAV.shop.has(t.shop_id)&&!USED.shop[t.shop_id])return false;
     return !f.q||(t.name+t.shop_name).toLowerCase().includes(f.q)});
   const mode=$("#avail").value;
   rows=rows.map(t=>({...t,av:avail(t)})).filter(t=>mode==="all"||t.av.k==="now"||(mode==="soon"&&(t.av.k==="soon"||t.av.k==="busy"||t.av.k==="unknown")));
-  rows.sort((a,b)=>a.av.order-b.av.order||(FAV.girl.has(gk(b))-FAV.girl.has(gk(a)))||(b.av.left||0)-(a.av.left||0)||(a.av.wait||0)-(b.av.wait||0));
+  rows.sort((a,b)=>tierG(b)-tierG(a)||a.av.order-b.av.order||(!!USED.shop[b.shop_id]-!!USED.shop[a.shop_id])||(b.av.left||0)-(a.av.left||0)||(a.av.wait||0)-(b.av.wait||0));
   const nm=jstMinutes();
   $("#count").textContent=`${rows.length} 人（${String(Math.floor(nm/60)).padStart(2,"0")}:${String(nm%60).padStart(2,"0")} 時点）`;
-  $("#grid").innerHTML=rows.length?rows.map(t=>`<button class="card${HID.girl.has(gk(t))?" dim":""}" data-girl="${esc(gk(t))}">${photo(t.img,t.name)}${FAV.girl.has(gk(t))?'<span class="star">★</span>':""}<b>${esc(t.name)} <small>(${t.age})</small></b><span class="badge ${t.av.k}">${esc(t.av.label)}</span><span class="t">${IC.cal} ${esc(t.time||"時間未定")}</span><span class="s">${esc(t.shop_name)}</span>${t.src==="公式HP"?'<span class="src">公式HPの出勤表より</span>':""}</button>`).join(""):`<div class="empty">${mode==="now"?"今入れる子は見つかりませんでした。「これから入れる子も」に切り替えてみてください。":"本日出勤のデータがまだありません。"}</div>`;
+  $("#grid").innerHTML=rows.length?rows.map(t=>`<button class="card${HID.girl.has(gk(t))?" dim":""}${tierG(t)===2?" t-used":tierG(t)===1?" t-fav":""}" data-girl="${esc(gk(t))}">${photo(t.img,t.name)}${girlMark(t)}<b>${esc(t.name)} <small>(${t.age})</small></b><span class="badge ${t.av.k}">${esc(t.av.label)}</span><span class="t">${IC.cal} ${esc(t.time||"時間未定")}</span><span class="s">${esc(t.shop_name)}</span>${t.src==="公式HP"?'<span class="src">公式HPの出勤表より</span>':""}</button>`).join(""):`<div class="empty">${mode==="now"?"今入れる子は見つかりませんでした。「これから入れる子も」に切り替えてみてください。":"本日出勤のデータがまだありません。"}</div>`;
   const age=TODAY_AT?(Date.now()-TODAY_AT)/60000:null;
   $("#grid").insertAdjacentHTML("afterbegin",age!=null&&age>90?`<div class="stale" style="grid-column:1/-1">出勤情報は${Math.round(age/60)}時間前のものです。お店の出勤ページで最新を確認してください。</div>`:"");
 }
@@ -474,12 +499,12 @@ function openGirl(key){
   const t=GIRLS[key];if(!t)return;const s=SHOP_BY[t.shop_id]||{};const a=avail(t);
   const days=[];for(let i=13;i>=0;i--){const d=new Date(Date.now()+9*3600e3-i*864e5);days.push(d.toISOString().slice(0,10))}
   const h=HIST[key]||{};const worked=days.filter(d=>h[d]).length;
-  const isF=FAV.girl.has(key),isH=HID.girl.has(key);
+  const isF=FAV.girl.has(key),isH=HID.girl.has(key),usedD=USED.girl[key];
   const sch=t.src==="公式HP"?t.url:(s.hp_schedule||"");
   $("#girl").innerHTML=`<div class="gd">${t.img?`<img class="ph" src="${esc(t.img)}" alt="${esc(t.name)}" referrerpolicy="no-referrer">`:`<span class="ph"></span>`}
    <button class="x" data-act="close" aria-label="閉じる">×</button>
    <div class="in">
-    <div><h3>${esc(t.name)}<small>${t.age}歳</small></h3><div class="shopn">${esc(t.shop_name)}</div></div>
+    <div><h3>${esc(t.name)}<small>${t.age}歳</small></h3><div class="shopn">${esc(t.shop_name)}${usedD?`　<span class="tag usedtag">利用済み ${md(usedD)}</span>`:isF?'　<span class="tag favtag">★ お気に入り</span>':""}</div></div>
     <div class="row"><span class="badge ${a.k}">${esc(a.label)}</span><span class="t">${IC.cal} 本日 ${esc(t.time||"時間未定")}</span></div>
     <div><b style="font-size:.85rem">直近2週間の出勤（${worked}日）</b>
      <div class="hist">${days.map(d=>{const dt=new Date(d);return `<div class="${h[d]?"on":""}"><b>${dt.getUTCDate()}</b>${WD[dt.getUTCDay()]}${h[d]?`<small>${esc(h[d].replace(/〜.*/,"〜"))}</small>`:""}</div>`}).join("")}</div>
@@ -487,6 +512,7 @@ function openGirl(key){
     ${sch?`<a class="btn hp" href="${esc(sch)}" ${ext}>${IC.cal}公式HPで出勤を確認</a>`:(s.hp?`<a class="btn hp" href="${esc(s.hp)}" ${ext}>${IC.globe}公式HPを開く</a>`:"")}
     ${s.phone?`<a class="btn call" href="tel:${esc(telOf(s.phone))}"><small>${IC.phone} タップで電話</small><b>${esc(s.phone)}</b></a>`:""}
     ${t.src!=="公式HP"&&t.url?`<a class="btn" href="${esc(t.url)}" ${ext}>${IC.link}プロフィール（掲載サイト）</a>`:""}
+    <button class="btn usedbtn${usedD?" on":""}" data-act="used-girl" data-key="${esc(key)}">${usedD?`利用済み（${md(usedD)}）を取り消す`:"この子を利用した"}</button>
     <div class="row"><button class="btn" style="flex:1" data-act="fav-girl" data-key="${esc(key)}">${isF?"★ お気に入り解除":"☆ お気に入り"}</button><button class="btn" style="flex:1" data-act="hid-girl" data-key="${esc(key)}">${isH?"非表示を解除":"この子を非表示"}</button></div>
    </div></div>`;
   if(!$("#girl").open)$("#girl").showModal();
@@ -496,12 +522,14 @@ document.addEventListener("click",e=>{
   if(act){const k=act.dataset.key,a=act.dataset.act;
     if(a==="close"){$("#girl").close();return}
     if(a==="fav-shop")flip(FAV,"fav","shop",k);
+    if(a==="used-shop"){flipUsed("shop",k);toast(USED.shop[k]?"利用済みにしました":"利用済みを取り消しました")}
     if(a==="hid-shop"){flip(HID,"hid","shop",k);const un=ST.get("unhid-shop");HID.shop.has(k)?un.delete(k):un.add(k);ST.set("unhid-shop",un);GH.sync()}
     if(a==="gh-save"){const v=($("#ghtoken").value||"").trim();if(!/^(github_pat_|ghp_)/.test(v)){toast("github_pat_ で始まる文字列を貼ってください");return}GH.setToken(v);GH.sync();render();return}
     if(a==="gh-sync"){GH.sync();return}
     if(a==="gh-off"){GH.setToken("");GH.msg="";render();return}
     if(a==="hid-tag")flip(HID,"hid","tag",k);
     if(a==="fav-girl"){flip(FAV,"fav","girl",k);openGirl(k)}
+    if(a==="used-girl"){flipUsed("girl",k);openGirl(k)}
     if(a==="hid-girl"){flip(HID,"hid","girl",k);openGirl(k)}
     render();return}
   const g=e.target.closest("[data-girl]");if(g){openGirl(g.dataset.girl);return}
