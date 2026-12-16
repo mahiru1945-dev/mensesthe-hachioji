@@ -1,68 +1,101 @@
 {
- "updated": "2026-12-16T00:08:08.198612+09:00",
+ "updated": "2026-12-16T16:24:02.090237+09:00",
  "therapists": [
   {
    "shop_id": "k-a6059e8a",
    "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
-   "name": "りんか",
-   "age": 24,
-   "time": "00:44〜",
+   "name": "ふゆ",
+   "age": 29,
+   "time": "16:04〜",
    "state": "now",
    "now": true,
-   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20260907230839107.jpg?width=150&height=200&type=resize&quality=80",
-   "url": "https://fuzoku.jp/tachika0/girl/1436/"
+   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20260728125457491.jpg?width=150&height=200&type=resize&quality=80",
+   "url": "https://fuzoku.jp/tachika0/girl/1465/"
   },
   {
    "shop_id": "k-a6059e8a",
    "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
-   "name": "もか",
+   "name": "れん",
+   "age": 19,
+   "time": "16:04〜",
+   "state": "now",
+   "now": true,
+   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20260402140859819.jpg?width=150&height=200&type=resize&quality=80",
+   "url": "https://fuzoku.jp/tachika0/girl/1441/"
+  },
+  {
+   "shop_id": "k-a6059e8a",
+   "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
+   "name": "はな",
    "age": 22,
-   "time": "00:44〜",
+   "time": "15:44〜",
    "state": "now",
    "now": true,
-   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20261006111159842_h2qek4xj.jpg?width=150&height=200&type=resize&quality=80",
-   "url": "https://fuzoku.jp/tachika0/girl/1456/"
+   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20261215122431444_7pebw897.jpg?width=150&height=200&type=resize&quality=80",
+   "url": "https://fuzoku.jp/tachika0/girl/1517/"
   },
   {
    "shop_id": "k-a6059e8a",
    "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
-   "name": "きよか",
-   "age": 21,
-   "time": "00:34〜",
+   "name": "ゆあ",
+   "age": 28,
+   "time": "15:44〜",
    "state": "now",
    "now": true,
-   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20250922211234798.jpg?width=150&height=200&type=resize&quality=80",
-   "url": "https://fuzoku.jp/tachika0/girl/1144/"
+   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20261212140809855_jiiiq8zw.jpg?width=150&height=200&type=resize&quality=80",
+   "url": "https://fuzoku.jp/tachika0/girl/1516/"
   },
   {
    "shop_id": "k-a6059e8a",
    "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
-   "name": "しい",
-   "age": 20,
-   "time": "00:24〜",
-   "state": "now",
-   "now": true,
-   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20250922211307242.jpg?width=150&height=200&type=resize&quality=80",
-   "url": "https://fuzoku.jp/tachika0/girl/1160/"
-  },
-  {
-   "shop_id": "k-a6059e8a",
-   "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
-   "name": "ひよ",
-   "age": 25,
-   "time": "1:10〜",
+   "name": "つばき",
+   "age": 27,
+   "time": "17:00〜",
    "state": "later",
    "now": false,
-   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20261214185437812_72orpvki.jpg?width=150&height=200&type=resize&quality=80",
-   "url": "https://fuzoku.jp/tachika0/girl/1484/"
+   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20260121115726938.jpg?width=150&height=200&type=resize&quality=80",
+   "url": "https://fuzoku.jp/tachika0/girl/1378/"
+  },
+  {
+   "shop_id": "k-a6059e8a",
+   "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
+   "name": "うい",
+   "age": 23,
+   "time": "18:30〜",
+   "state": "later",
+   "now": false,
+   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20261202170546487_5am2kj5l.jpg?width=150&height=200&type=resize&quality=80",
+   "url": "https://fuzoku.jp/tachika0/girl/1402/"
+  },
+  {
+   "shop_id": "k-a6059e8a",
+   "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
+   "name": "しおり",
+   "age": 25,
+   "time": "19:00〜",
+   "state": "later",
+   "now": false,
+   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20261202205628311_p0cb4bw5.jpg?width=150&height=200&type=resize&quality=80",
+   "url": "https://fuzoku.jp/tachika0/girl/1462/"
+  },
+  {
+   "shop_id": "k-a6059e8a",
+   "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
+   "name": "さゆ",
+   "age": 25,
+   "time": "17:00〜23:00",
+   "state": "",
+   "now": false,
+   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20261025184453684_5vj87jl2.jpg?width=150&height=200&type=resize&quality=80",
+   "url": "https://fuzoku.jp/tachika0/girl/1147/"
   },
   {
    "shop_id": "k-a6059e8a",
    "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
    "name": "けいと",
    "age": 28,
-   "time": "1:40〜",
-   "state": "later",
+   "time": "18:00〜翌5:00",
+   "state": "",
    "now": false,
    "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20260721215223516.jpg?width=150&height=200&type=resize&quality=80",
    "url": "https://fuzoku.jp/tachika0/girl/1039/"
@@ -70,24 +103,101 @@
   {
    "shop_id": "k-a6059e8a",
    "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
-   "name": "こころ",
-   "age": 32,
-   "time": "1:40〜",
-   "state": "later",
-   "now": false,
-   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20260127124058944.jpg?width=150&height=200&type=resize&quality=80",
-   "url": "https://fuzoku.jp/tachika0/girl/1259/"
-  },
-  {
-   "shop_id": "k-a6059e8a",
-   "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
    "name": "みつば",
    "age": 23,
-   "time": "0:00〜翌5:00",
+   "time": "18:00〜翌5:00",
    "state": "",
    "now": false,
    "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20250922211257436.jpg?width=150&height=200&type=resize&quality=80",
    "url": "https://fuzoku.jp/tachika0/girl/1077/"
+  },
+  {
+   "shop_id": "k-a6059e8a",
+   "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
+   "name": "ねね",
+   "age": 23,
+   "time": "18:00〜23:00",
+   "state": "",
+   "now": false,
+   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20261208101429943_logzb2p1.jpg?width=150&height=200&type=resize&quality=80",
+   "url": "https://fuzoku.jp/tachika0/girl/1116/"
+  },
+  {
+   "shop_id": "k-a6059e8a",
+   "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
+   "name": "あゆ",
+   "age": 18,
+   "time": "18:00〜翌5:00",
+   "state": "",
+   "now": false,
+   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20260108205611358.jpg?width=150&height=200&type=resize&quality=80",
+   "url": "https://fuzoku.jp/tachika0/girl/1124/"
+  },
+  {
+   "shop_id": "k-a6059e8a",
+   "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
+   "name": "ゆうき",
+   "age": 25,
+   "time": "18:00〜翌5:00",
+   "state": "",
+   "now": false,
+   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20250922211515229.jpg?width=150&height=200&type=resize&quality=80",
+   "url": "https://fuzoku.jp/tachika0/girl/1198/"
+  },
+  {
+   "shop_id": "k-a6059e8a",
+   "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
+   "name": "ねむ",
+   "age": 26,
+   "time": "20:00〜翌5:00",
+   "state": "",
+   "now": false,
+   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/2026071315150688.jpg?width=150&height=200&type=resize&quality=80",
+   "url": "https://fuzoku.jp/tachika0/girl/1423/"
+  },
+  {
+   "shop_id": "k-a6059e8a",
+   "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
+   "name": "りんか",
+   "age": 24,
+   "time": "22:00〜翌5:00",
+   "state": "",
+   "now": false,
+   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20260907230839107.jpg?width=150&height=200&type=resize&quality=80",
+   "url": "https://fuzoku.jp/tachika0/girl/1436/"
+  },
+  {
+   "shop_id": "k-a6059e8a",
+   "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
+   "name": "れのん",
+   "age": 19,
+   "time": "23:00〜翌5:00",
+   "state": "",
+   "now": false,
+   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20261113091626669_a0eckuq4.jpg?width=150&height=200&type=resize&quality=80",
+   "url": "https://fuzoku.jp/tachika0/girl/1505/"
+  },
+  {
+   "shop_id": "k-a6059e8a",
+   "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
+   "name": "じゅり",
+   "age": 19,
+   "time": "23:30〜翌1:00",
+   "state": "",
+   "now": false,
+   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20250922211521954.jpg?width=150&height=200&type=resize&quality=80",
+   "url": "https://fuzoku.jp/tachika0/girl/1167/"
+  },
+  {
+   "shop_id": "k-a6059e8a",
+   "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
+   "name": "しお",
+   "age": 23,
+   "time": "23:30〜翌3:00",
+   "state": "",
+   "now": false,
+   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20261015035020282_y4v08s6x.jpg?width=150&height=200&type=resize&quality=80",
+   "url": "https://fuzoku.jp/tachika0/girl/1418/"
   },
   {
    "shop_id": "k-a6059e8a",
@@ -99,17 +209,6 @@
    "now": false,
    "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20261215193210210_5u19l29c.jpg?width=150&height=200&type=resize&quality=80",
    "url": "https://fuzoku.jp/tachika0/girl/1497/"
-  },
-  {
-   "shop_id": "k-a6059e8a",
-   "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
-   "name": "うい",
-   "age": 23,
-   "time": "",
-   "state": "",
-   "now": false,
-   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20261202170546487_5am2kj5l.jpg?width=150&height=200&type=resize&quality=80",
-   "url": "https://fuzoku.jp/tachika0/girl/1402/"
   },
   {
    "shop_id": "k-a6059e8a",
@@ -158,72 +257,6 @@
   {
    "shop_id": "k-a6059e8a",
    "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
-   "name": "みみ",
-   "age": 19,
-   "time": "",
-   "state": "ended",
-   "now": false,
-   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20250922211507527.jpg?width=150&height=200&type=resize&quality=80",
-   "url": "https://fuzoku.jp/tachika0/girl/1228/"
-  },
-  {
-   "shop_id": "k-a6059e8a",
-   "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
-   "name": "つばき",
-   "age": 27,
-   "time": "",
-   "state": "ended",
-   "now": false,
-   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20260121115726938.jpg?width=150&height=200&type=resize&quality=80",
-   "url": "https://fuzoku.jp/tachika0/girl/1378/"
-  },
-  {
-   "shop_id": "k-a6059e8a",
-   "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
-   "name": "める",
-   "age": 22,
-   "time": "",
-   "state": "ended",
-   "now": false,
-   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20260509125015785.jpg?width=150&height=200&type=resize&quality=80",
-   "url": "https://fuzoku.jp/tachika0/girl/1385/"
-  },
-  {
-   "shop_id": "k-a6059e8a",
-   "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
-   "name": "ねむ",
-   "age": 26,
-   "time": "",
-   "state": "ended",
-   "now": false,
-   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/2026071315150688.jpg?width=150&height=200&type=resize&quality=80",
-   "url": "https://fuzoku.jp/tachika0/girl/1423/"
-  },
-  {
-   "shop_id": "k-a6059e8a",
-   "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
-   "name": "りん",
-   "age": 24,
-   "time": "",
-   "state": "ended",
-   "now": false,
-   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20260216120932210.jpg?width=150&height=200&type=resize&quality=80",
-   "url": "https://fuzoku.jp/tachika0/girl/1424/"
-  },
-  {
-   "shop_id": "k-a6059e8a",
-   "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
-   "name": "まみ",
-   "age": 25,
-   "time": "",
-   "state": "ended",
-   "now": false,
-   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20260317132738739.jpg?width=150&height=200&type=resize&quality=80",
-   "url": "https://fuzoku.jp/tachika0/girl/1438/"
-  },
-  {
-   "shop_id": "k-a6059e8a",
-   "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
    "name": "まり",
    "age": 24,
    "time": "",
@@ -235,24 +268,24 @@
   {
    "shop_id": "k-a6059e8a",
    "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
-   "name": "しおり",
-   "age": 25,
+   "name": "かりん",
+   "age": 23,
    "time": "",
    "state": "ended",
    "now": false,
-   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20261202205628311_p0cb4bw5.jpg?width=150&height=200&type=resize&quality=80",
-   "url": "https://fuzoku.jp/tachika0/girl/1462/"
+   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20261130132238251_c9ol0tkt.jpg?width=150&height=200&type=resize&quality=80",
+   "url": "https://fuzoku.jp/tachika0/girl/1466/"
   },
   {
    "shop_id": "k-a6059e8a",
    "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
-   "name": "りお",
-   "age": 26,
+   "name": "れい",
+   "age": 19,
    "time": "",
    "state": "ended",
    "now": false,
-   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20261108130943342_f710qny9.jpg?width=150&height=200&type=resize&quality=80",
-   "url": "https://fuzoku.jp/tachika0/girl/1467/"
+   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20260724200353397.jpg?width=150&height=200&type=resize&quality=80",
+   "url": "https://fuzoku.jp/tachika0/girl/1474/"
   },
   {
    "shop_id": "k-a6059e8a",
@@ -266,44 +299,11 @@
    "url": "https://fuzoku.jp/tachika0/girl/1495/"
   },
   {
-   "shop_id": "k-a6059e8a",
-   "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
-   "name": "はるの",
-   "age": 23,
-   "time": "",
-   "state": "ended",
-   "now": false,
-   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20261027191457668_r9x6cvvw.jpg?width=150&height=200&type=resize&quality=80",
-   "url": "https://fuzoku.jp/tachika0/girl/1503/"
-  },
-  {
-   "shop_id": "k-a6059e8a",
-   "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
-   "name": "ゆあ",
-   "age": 28,
-   "time": "",
-   "state": "ended",
-   "now": false,
-   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20261212140809855_jiiiq8zw.jpg?width=150&height=200&type=resize&quality=80",
-   "url": "https://fuzoku.jp/tachika0/girl/1516/"
-  },
-  {
-   "shop_id": "k-a6059e8a",
-   "shop_name": "東京メンズボディクリニック TMBC 立川店（リップグループ）",
-   "name": "はな",
-   "age": 22,
-   "time": "",
-   "state": "ended",
-   "now": false,
-   "img": "https://d1ywb8dvwodsnl.cloudfront.net/files.fuzoku.jp/img/shop/tachika0/gimg/20261215122431444_7pebw897.jpg?width=150&height=200&type=resize&quality=80",
-   "url": "https://fuzoku.jp/tachika0/girl/1517/"
-  },
-  {
    "shop_id": "k-50270390",
    "shop_name": "アドミsince2002立川デリヘル&Go To FANTASY東京本店",
    "name": "あまね",
    "age": 21,
-   "time": "00:25〜",
+   "time": "15:45〜",
    "state": "now",
    "now": true,
    "img": "https://fuzoku-images.ranking-deli.jp/93525/5884922/img1_20261201141535.jpg",
@@ -312,10 +312,21 @@
   {
    "shop_id": "k-50270390",
    "shop_name": "アドミsince2002立川デリヘル&Go To FANTASY東京本店",
+   "name": "うみ",
+   "age": 20,
+   "time": "17:40〜14:00",
+   "state": "later",
+   "now": false,
+   "img": "https://fuzoku-images.ranking-deli.jp/93525/5974684/img1_20261201152828.jpg",
+   "url": "https://ranking-deli.jp/tokyo/area39/style2/4517/5974684/"
+  },
+  {
+   "shop_id": "k-50270390",
+   "shop_name": "アドミsince2002立川デリヘル&Go To FANTASY東京本店",
    "name": "かれん",
    "age": 29,
-   "time": "01:05〜18:00",
-   "state": "later",
+   "time": "",
+   "state": "",
    "now": false,
    "img": "https://fuzoku-images.ranking-deli.jp/93525/351993/img1_20260916202436.jpg",
    "url": "https://ranking-deli.jp/tokyo/area39/style2/4517/351993/"
@@ -323,156 +334,123 @@
   {
    "shop_id": "k-50270390",
    "shop_name": "アドミsince2002立川デリヘル&Go To FANTASY東京本店",
-   "name": "まどか",
-   "age": 23,
-   "time": "",
-   "state": "ended",
+   "name": "ゆな",
+   "age": 24,
+   "time": "20:30〜20:30",
+   "state": "later",
    "now": false,
-   "img": "https://fuzoku-images.ranking-deli.jp/93525/5634616/img1_20261212214630.jpg",
-   "url": "https://ranking-deli.jp/tokyo/area39/style2/4517/5634616/"
+   "img": "https://fuzoku-images.ranking-deli.jp/93525/5867103/img1_20261212220559.jpg",
+   "url": "https://ranking-deli.jp/tokyo/area39/style2/4517/5867103/"
   },
   {
    "shop_id": "k-50270390",
    "shop_name": "アドミsince2002立川デリヘル&Go To FANTASY東京本店",
-   "name": "にこ",
+   "name": "めぐ",
    "age": 20,
    "time": "",
    "state": "ended",
    "now": false,
-   "img": "https://fuzoku-images.ranking-deli.jp/93525/5917167/img1_20261125175230.jpg",
-   "url": "https://ranking-deli.jp/tokyo/area39/style2/4517/5917167/"
+   "img": "https://fuzoku-images.ranking-deli.jp/93525/6007053/img1_20261216153325.jpg",
+   "url": "https://ranking-deli.jp/tokyo/area39/style2/4517/6007053/"
   },
   {
-   "shop_id": "k-50270390",
-   "shop_name": "アドミsince2002立川デリヘル&Go To FANTASY東京本店",
-   "name": "うみ",
-   "age": 20,
-   "time": "",
-   "state": "ended",
+   "shop_id": "k-0d1641fc",
+   "shop_name": "マダムの品格",
+   "name": "みき",
+   "age": 36,
+   "time": "16:13〜",
+   "state": "now",
+   "now": true,
+   "img": "https://fuzoku-images.ranking-deli.jp/madamnohinkaku/5594998/img1_20260924135329.jpg",
+   "url": "https://ranking-deli.jp/tokyo/area39/style2/18488/5594998/"
+  },
+  {
+   "shop_id": "k-0d1641fc",
+   "shop_name": "マダムの品格",
+   "name": "ましろ",
+   "age": 30,
+   "time": "16:10〜",
+   "state": "now",
+   "now": true,
+   "img": "https://fuzoku-images.ranking-deli.jp/madamnohinkaku/5978102/img1_20261208185926.jpg",
+   "url": "https://ranking-deli.jp/tokyo/area39/style2/18488/5978102/"
+  },
+  {
+   "shop_id": "k-0d1641fc",
+   "shop_name": "マダムの品格",
+   "name": "ゆり",
+   "age": 30,
+   "time": "16:07〜",
+   "state": "now",
+   "now": true,
+   "img": "https://fuzoku-images.ranking-deli.jp/madamnohinkaku/1378058/img1_20191212215051.jpg",
+   "url": "https://ranking-deli.jp/tokyo/area39/style2/18488/1378058/"
+  },
+  {
+   "shop_id": "k-0d1641fc",
+   "shop_name": "マダムの品格",
+   "name": "れいな",
+   "age": 37,
+   "time": "16:04〜",
+   "state": "now",
+   "now": true,
+   "img": "https://fuzoku-images.ranking-deli.jp/madamnohinkaku/572016/img1_20180226142652.jpg",
+   "url": "https://ranking-deli.jp/tokyo/area39/style2/18488/572016/"
+  },
+  {
+   "shop_id": "k-0d1641fc",
+   "shop_name": "マダムの品格",
+   "name": "とわ",
+   "age": 31,
+   "time": "17:10〜10:00",
+   "state": "later",
    "now": false,
-   "img": "https://fuzoku-images.ranking-deli.jp/93525/5974684/img1_20261201152828.jpg",
-   "url": "https://ranking-deli.jp/tokyo/area39/style2/4517/5974684/"
+   "img": "https://fuzoku-images.ranking-deli.jp/madamnohinkaku/5823959/img1_20260917125040.jpg",
+   "url": "https://ranking-deli.jp/tokyo/area39/style2/18488/5823959/"
+  },
+  {
+   "shop_id": "k-0d1641fc",
+   "shop_name": "マダムの品格",
+   "name": "さら",
+   "age": 27,
+   "time": "17:59〜10:00",
+   "state": "later",
+   "now": false,
+   "img": "https://fuzoku-images.ranking-deli.jp/madamnohinkaku/571958/img1_20200109231630.jpg",
+   "url": "https://ranking-deli.jp/tokyo/area39/style2/18488/571958/"
+  },
+  {
+   "shop_id": "k-0d1641fc",
+   "shop_name": "マダムの品格",
+   "name": "ふゆ",
+   "age": 31,
+   "time": "",
+   "state": "",
+   "now": false,
+   "img": "https://fuzoku-images.ranking-deli.jp/madamnohinkaku/5547945/img1_20261209230632.jpg",
+   "url": "https://ranking-deli.jp/tokyo/area39/style2/18488/5547945/"
   },
   {
    "shop_id": "k-0d1641fc",
    "shop_name": "マダムの品格",
    "name": "かなで",
    "age": 32,
-   "time": "00:41〜",
-   "state": "now",
-   "now": true,
+   "time": "",
+   "state": "",
+   "now": false,
    "img": "https://fuzoku-images.ranking-deli.jp/madamnohinkaku/4111532/img1_20260212191652.jpg",
    "url": "https://ranking-deli.jp/tokyo/area39/style2/18488/4111532/"
   },
   {
    "shop_id": "k-0d1641fc",
    "shop_name": "マダムの品格",
-   "name": "えみ",
-   "age": 25,
-   "time": "00:38〜",
-   "state": "now",
-   "now": true,
-   "img": "https://fuzoku-images.ranking-deli.jp/madamnohinkaku/2787699/img1_20261202184841.jpg",
-   "url": "https://ranking-deli.jp/tokyo/area39/style2/18488/2787699/"
-  },
-  {
-   "shop_id": "k-0d1641fc",
-   "shop_name": "マダムの品格",
-   "name": "ことね",
-   "age": 29,
-   "time": "00:35〜",
-   "state": "now",
-   "now": true,
-   "img": "https://fuzoku-images.ranking-deli.jp/madamnohinkaku/1504852/img1_20251210192108.jpg",
-   "url": "https://ranking-deli.jp/tokyo/area39/style2/18488/1504852/"
-  },
-  {
-   "shop_id": "k-0d1641fc",
-   "shop_name": "マダムの品格",
-   "name": "はるな",
-   "age": 28,
-   "time": "00:05〜",
-   "state": "now",
-   "now": true,
-   "img": "https://fuzoku-images.ranking-deli.jp/madamnohinkaku/571992/img1_20180226141428.jpg",
-   "url": "https://ranking-deli.jp/tokyo/area39/style2/18488/571992/"
-  },
-  {
-   "shop_id": "k-0d1641fc",
-   "shop_name": "マダムの品格",
-   "name": "まひる",
-   "age": 28,
-   "time": "00:05〜",
-   "state": "now",
-   "now": true,
-   "img": "https://fuzoku-images.ranking-deli.jp/madamnohinkaku/571980/img1_20180226141058.jpg",
-   "url": "https://ranking-deli.jp/tokyo/area39/style2/18488/571980/"
-  },
-  {
-   "shop_id": "k-0d1641fc",
-   "shop_name": "マダムの品格",
-   "name": "なつな",
-   "age": 32,
-   "time": "00:05〜",
-   "state": "now",
-   "now": true,
-   "img": "https://fuzoku-images.ranking-deli.jp/madamnohinkaku/1668953/img1_20201020104040.jpg",
-   "url": "https://ranking-deli.jp/tokyo/area39/style2/18488/1668953/"
-  },
-  {
-   "shop_id": "k-0d1641fc",
-   "shop_name": "マダムの品格",
-   "name": "ゆか",
-   "age": 33,
-   "time": "00:05〜",
-   "state": "now",
-   "now": true,
-   "img": "https://fuzoku-images.ranking-deli.jp/madamnohinkaku/5817645/img1_20260913233356.jpg",
-   "url": "https://ranking-deli.jp/tokyo/area39/style2/18488/5817645/"
-  },
-  {
-   "shop_id": "k-0d1641fc",
-   "shop_name": "マダムの品格",
-   "name": "れいか",
-   "age": 33,
+   "name": "ひかり",
+   "age": 40,
    "time": "",
-   "state": "ended",
+   "state": "",
    "now": false,
-   "img": "https://fuzoku-images.ranking-deli.jp/madamnohinkaku/868520/img1_20250310151450.jpg",
-   "url": "https://ranking-deli.jp/tokyo/area39/style2/18488/868520/"
-  },
-  {
-   "shop_id": "k-0d1641fc",
-   "shop_name": "マダムの品格",
-   "name": "りぜ",
-   "age": 33,
-   "time": "",
-   "state": "ended",
-   "now": false,
-   "img": "https://fuzoku-images.ranking-deli.jp/madamnohinkaku/5980422/img1_20261202203941.jpg",
-   "url": "https://ranking-deli.jp/tokyo/area39/style2/18488/5980422/"
-  },
-  {
-   "shop_id": "k-0d1641fc",
-   "shop_name": "マダムの品格",
-   "name": "くるみ",
-   "age": 34,
-   "time": "",
-   "state": "ended",
-   "now": false,
-   "img": "https://fuzoku-images.ranking-deli.jp/madamnohinkaku/5529364/img1_20260526224814.jpg",
-   "url": "https://ranking-deli.jp/tokyo/area39/style2/18488/5529364/"
-  },
-  {
-   "shop_id": "k-0d1641fc",
-   "shop_name": "マダムの品格",
-   "name": "りん",
-   "age": 30,
-   "time": "",
-   "state": "ended",
-   "now": false,
-   "img": "https://fuzoku-images.ranking-deli.jp/madamnohinkaku/5535070/img1_20260424152353.jpg",
-   "url": "https://ranking-deli.jp/tokyo/area39/style2/18488/5535070/"
+   "img": "https://fuzoku-images.ranking-deli.jp/madamnohinkaku/6004440/img1_20261215002042.jpg",
+   "url": "https://ranking-deli.jp/tokyo/area39/style2/18488/6004440/"
   },
   {
    "shop_id": "k-0d1641fc",
@@ -480,7 +458,7 @@
    "name": "わかな",
    "age": 36,
    "time": "",
-   "state": "ended",
+   "state": "",
    "now": false,
    "img": "https://fuzoku-images.ranking-deli.jp/madamnohinkaku/5824034/img1_20260917133825.jpg",
    "url": "https://ranking-deli.jp/tokyo/area39/style2/18488/5824034/"
@@ -488,24 +466,35 @@
   {
    "shop_id": "k-0d1641fc",
    "shop_name": "マダムの品格",
-   "name": "みはる",
+   "name": "ふたば",
    "age": 34,
    "time": "",
-   "state": "ended",
+   "state": "",
    "now": false,
-   "img": "https://fuzoku-images.ranking-deli.jp/madamnohinkaku/5822153/img1_20260916134143.jpg",
-   "url": "https://ranking-deli.jp/tokyo/area39/style2/18488/5822153/"
+   "img": "https://fuzoku-images.ranking-deli.jp/madamnohinkaku/5198466/img1_20260522002156.jpg",
+   "url": "https://ranking-deli.jp/tokyo/area39/style2/18488/5198466/"
   },
   {
    "shop_id": "k-0d1641fc",
    "shop_name": "マダムの品格",
-   "name": "さら",
-   "age": 27,
+   "name": "ひろ",
+   "age": 28,
    "time": "",
-   "state": "ended",
+   "state": "",
    "now": false,
-   "img": "https://fuzoku-images.ranking-deli.jp/madamnohinkaku/571958/img1_20200109231630.jpg",
-   "url": "https://ranking-deli.jp/tokyo/area39/style2/18488/571958/"
+   "img": "https://fuzoku-images.ranking-deli.jp/madamnohinkaku/571922/img1_20191227174752.jpg",
+   "url": "https://ranking-deli.jp/tokyo/area39/style2/18488/571922/"
+  },
+  {
+   "shop_id": "k-0d1641fc",
+   "shop_name": "マダムの品格",
+   "name": "うらら",
+   "age": 35,
+   "time": "",
+   "state": "",
+   "now": false,
+   "img": "https://fuzoku-images.ranking-deli.jp/madamnohinkaku/1265146/img1_20250310151520.jpg",
+   "url": "https://ranking-deli.jp/tokyo/area39/style2/18488/1265146/"
   },
   {
    "shop_id": "k-0d1641fc",
@@ -521,24 +510,35 @@
   {
    "shop_id": "k-0d1641fc",
    "shop_name": "マダムの品格",
-   "name": "ちか",
-   "age": 32,
+   "name": "ひなの",
+   "age": 34,
    "time": "",
    "state": "ended",
    "now": false,
-   "img": "https://fuzoku-images.ranking-deli.jp/madamnohinkaku/5448069/img1_20261015204616.jpg",
-   "url": "https://ranking-deli.jp/tokyo/area39/style2/18488/5448069/"
+   "img": "https://fuzoku-images.ranking-deli.jp/madamnohinkaku/5432604/img1_20261018233244.jpg",
+   "url": "https://ranking-deli.jp/tokyo/area39/style2/18488/5432604/"
   },
   {
    "shop_id": "k-0d1641fc",
    "shop_name": "マダムの品格",
-   "name": "よう",
-   "age": 37,
+   "name": "すずか",
+   "age": 29,
    "time": "",
    "state": "ended",
    "now": false,
-   "img": "https://fuzoku-images.ranking-deli.jp/madamnohinkaku/572010/img1_20180226142321.jpg",
-   "url": "https://ranking-deli.jp/tokyo/area39/style2/18488/572010/"
+   "img": "https://fuzoku-images.ranking-deli.jp/madamnohinkaku/2604315/img1_20241203105724.jpg",
+   "url": "https://ranking-deli.jp/tokyo/area39/style2/18488/2604315/"
+  },
+  {
+   "shop_id": "k-0466d158",
+   "shop_name": "八王子アロマガーデン",
+   "name": "森田りな",
+   "age": 23,
+   "time": "15:50〜",
+   "state": "now",
+   "now": true,
+   "img": "https://fuzoku-images.ranking-deli.jp/93511/5057164/img1_20261212192720.jpg",
+   "url": "https://ranking-deli.jp/tokyo/area220/style7/4715/5057164/"
   },
   {
    "shop_id": "k-0466d158",
@@ -552,147 +552,92 @@
    "url": "https://ranking-deli.jp/tokyo/area220/style7/4715/5981662/"
   },
   {
-   "shop_id": "k-0466d158",
-   "shop_name": "八王子アロマガーデン",
-   "name": "森田りな",
-   "age": 23,
-   "time": "",
-   "state": "",
-   "now": false,
-   "img": "https://fuzoku-images.ranking-deli.jp/93511/5057164/img1_20261212192720.jpg",
-   "url": "https://ranking-deli.jp/tokyo/area220/style7/4715/5057164/"
-  },
-  {
-   "shop_id": "k-0466d158",
-   "shop_name": "八王子アロマガーデン",
-   "name": "佐倉のの",
-   "age": 29,
-   "time": "",
-   "state": "",
-   "now": false,
-   "img": "https://fuzoku-images.ranking-deli.jp/93511/5057174/img1_20260831163154.jpg",
-   "url": "https://ranking-deli.jp/tokyo/area220/style7/4715/5057174/"
-  },
-  {
-   "shop_id": "k-0466d158",
-   "shop_name": "八王子アロマガーデン",
-   "name": "ゆきの",
-   "age": 20,
-   "time": "",
-   "state": "",
-   "now": false,
-   "img": "https://fuzoku-images.ranking-deli.jp/93511/5903610/img1_20261104220924.jpg",
-   "url": "https://ranking-deli.jp/tokyo/area220/style7/4715/5903610/"
-  },
-  {
-   "shop_id": "k-0466d158",
-   "shop_name": "八王子アロマガーデン",
-   "name": "せいら",
-   "age": 24,
-   "time": "",
-   "state": "",
-   "now": false,
-   "img": "https://fuzoku-images.ranking-deli.jp/93511/6005048/img1_20261215123300.jpg",
-   "url": "https://ranking-deli.jp/tokyo/area220/style7/4715/6005048/"
-  },
-  {
-   "shop_id": "k-59569c31",
-   "shop_name": "紳士の嗜み 立川",
-   "name": "める",
-   "age": 24,
-   "time": "00:43〜",
-   "state": "now",
-   "now": true,
-   "img": "https://fuzoku-images.ranking-deli.jp/06855/3977703/img1_20261116182753.jpg",
-   "url": "https://ranking-deli.jp/tokyo/area39/style7/19216/3977703/"
-  },
-  {
-   "shop_id": "k-59569c31",
-   "shop_name": "紳士の嗜み 立川",
-   "name": "ゆりな",
-   "age": 25,
-   "time": "",
-   "state": "",
-   "now": false,
-   "img": "https://fuzoku-images.ranking-deli.jp/06855/2693349/img1_20261212184258.jpg",
-   "url": "https://ranking-deli.jp/tokyo/area39/style7/19216/2693349/"
-  },
-  {
-   "shop_id": "k-59569c31",
-   "shop_name": "紳士の嗜み 立川",
-   "name": "さき",
-   "age": 28,
-   "time": "",
-   "state": "",
-   "now": false,
-   "img": "https://fuzoku-images.ranking-deli.jp/06855/5006110/img1_20261116182416.jpg",
-   "url": "https://ranking-deli.jp/tokyo/area39/style7/19216/5006110/"
-  },
-  {
-   "shop_id": "k-59569c31",
-   "shop_name": "紳士の嗜み 立川",
-   "name": "ゆき",
-   "age": 27,
-   "time": "",
-   "state": "",
-   "now": false,
-   "img": "https://fuzoku-images.ranking-deli.jp/06855/4836958/img1_20261129221142.jpg",
-   "url": "https://ranking-deli.jp/tokyo/area39/style7/19216/4836958/"
-  },
-  {
    "shop_id": "k-59569c31",
    "shop_name": "紳士の嗜み 立川",
    "name": "あみ",
    "age": 23,
-   "time": "",
-   "state": "",
-   "now": false,
+   "time": "15:43〜",
+   "state": "now",
+   "now": true,
    "img": "https://fuzoku-images.ranking-deli.jp/06855/3688711/img1_20261116182458.jpg",
    "url": "https://ranking-deli.jp/tokyo/area39/style7/19216/3688711/"
   },
   {
    "shop_id": "k-59569c31",
    "shop_name": "紳士の嗜み 立川",
-   "name": "はづき",
-   "age": 25,
-   "time": "",
-   "state": "",
-   "now": false,
-   "img": "https://fuzoku-images.ranking-deli.jp/06855/4315981/img1_20261116182355.jpg",
-   "url": "https://ranking-deli.jp/tokyo/area39/style7/19216/4315981/"
-  },
-  {
-   "shop_id": "k-59569c31",
-   "shop_name": "紳士の嗜み 立川",
-   "name": "もえ",
+   "name": "えま",
    "age": 20,
    "time": "",
    "state": "",
    "now": false,
-   "img": "https://fuzoku-images.ranking-deli.jp/06855/5949255/img1_20261124180648.jpg",
-   "url": "https://ranking-deli.jp/tokyo/area39/style7/19216/5949255/"
+   "img": "https://fuzoku-images.ranking-deli.jp/06855/5825141/img1_20261116182707.jpg",
+   "url": "https://ranking-deli.jp/tokyo/area39/style7/19216/5825141/"
   },
   {
    "shop_id": "k-59569c31",
    "shop_name": "紳士の嗜み 立川",
-   "name": "ゆの",
-   "age": 27,
+   "name": "しおん",
+   "age": 21,
    "time": "",
    "state": "",
    "now": false,
-   "img": "https://fuzoku-images.ranking-deli.jp/06855/3924760/img1_20261116182916.jpg",
-   "url": "https://ranking-deli.jp/tokyo/area39/style7/19216/3924760/"
+   "img": "https://fuzoku-images.ranking-deli.jp/06855/5879538/img1_20261125181445.jpg",
+   "url": "https://ranking-deli.jp/tokyo/area39/style7/19216/5879538/"
   },
   {
    "shop_id": "k-59569c31",
    "shop_name": "紳士の嗜み 立川",
-   "name": "みこ",
-   "age": 22,
+   "name": "さな",
+   "age": 19,
    "time": "",
    "state": "",
    "now": false,
-   "img": "https://fuzoku-images.ranking-deli.jp/06855/5204330/img1_20261116182935.jpg",
-   "url": "https://ranking-deli.jp/tokyo/area39/style7/19216/5204330/"
+   "img": "https://fuzoku-images.ranking-deli.jp/06855/5899399/img1_20261120160146.jpg",
+   "url": "https://ranking-deli.jp/tokyo/area39/style7/19216/5899399/"
+  },
+  {
+   "shop_id": "k-59569c31",
+   "shop_name": "紳士の嗜み 立川",
+   "name": "ひびき",
+   "age": 28,
+   "time": "",
+   "state": "",
+   "now": false,
+   "img": "https://fuzoku-images.ranking-deli.jp/06855/1010655/img1_20261116182333.jpg",
+   "url": "https://ranking-deli.jp/tokyo/area39/style7/19216/1010655/"
+  },
+  {
+   "shop_id": "k-59569c31",
+   "shop_name": "紳士の嗜み 立川",
+   "name": "める",
+   "age": 24,
+   "time": "",
+   "state": "",
+   "now": false,
+   "img": "https://fuzoku-images.ranking-deli.jp/06855/3977703/img1_20261116182753.jpg",
+   "url": "https://ranking-deli.jp/tokyo/area39/style7/19216/3977703/"
+  },
+  {
+   "shop_id": "k-59569c31",
+   "shop_name": "紳士の嗜み 立川",
+   "name": "りの",
+   "age": 20,
+   "time": "",
+   "state": "",
+   "now": false,
+   "img": "https://fuzoku-images.ranking-deli.jp/06855/5791584/img1_20261121225456.jpg",
+   "url": "https://ranking-deli.jp/tokyo/area39/style7/19216/5791584/"
+  },
+  {
+   "shop_id": "k-59569c31",
+   "shop_name": "紳士の嗜み 立川",
+   "name": "やよい",
+   "age": 28,
+   "time": "",
+   "state": "",
+   "now": false,
+   "img": "https://fuzoku-images.ranking-deli.jp/06855/5920062/img1_20261118155829.jpg",
+   "url": "https://ranking-deli.jp/tokyo/area39/style7/19216/5920062/"
   }
  ]
 }
