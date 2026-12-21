@@ -1,5 +1,5 @@
 {
- "started": "2026-12-20T08:33:30.359857+09:00",
+ "started": "2026-12-21T08:52:05.215901+09:00",
  "steps": {
   "er_list_八王子": 43,
   "go_list_八王子": 58,
@@ -8,28 +8,28 @@
   "go_list_立川": 40,
   "added_立川": 0,
   "hp_check": {
-   "ok": 129,
+   "ok": 128,
    "ng": 7,
-   "unknown": 7
+   "unknown": 8
   },
-  "browse_schedule_found": 68,
+  "browse_schedule_found": 67,
   "browse": {
-   "ok": 124,
-   "ng": 19,
+   "ok": 122,
+   "ng": 21,
    "age_gate_passed": 1,
-   "new_screenshots": 1
+   "new_screenshots": 0
   },
   "reviews": {
    "shops": 97,
    "trouble_flag": 1
   },
   "news": {
-   "articles": 11,
+   "articles": 0,
    "shop_matches": 0
   },
   "schedule_pages": 2,
-  "therapists": 470,
-  "therapists_with_photo": 470,
+  "therapists": 435,
+  "therapists_with_photo": 435,
   "kaishun_fuzoku": 55,
   "kaishun_rdeli": 33,
   "kaishun_heaven": 0,
@@ -39,33 +39,33 @@
    "ng": 5,
    "unknown": 6
   },
-  "kaishun_browse_schedule_found": 33,
+  "kaishun_browse_schedule_found": 32,
   "kaishun_browse": {
    "ok": 68,
    "ng": 6,
    "age_gate_passed": 42,
    "new_screenshots": 0
   },
-  "kaishun_therapists": 51,
+  "kaishun_therapists": 88,
   "kaishun_shops": 79,
-  "kaishun_local": 6,
+  "kaishun_local": 7,
   "mens_official": {
    "schedule_pages": 71,
    "opened": 71,
-   "shops_with_girls": 11,
-   "girls": 76
+   "shops_with_girls": 10,
+   "girls": 82
   },
   "kaishun_official_roster_skipped": [
    "アドミsince2002立川デリヘル&Go To FANTASY東京本店"
   ],
   "kaishun_official": {
-   "schedule_pages": 3,
-   "opened": 3,
-   "shops_with_girls": 0,
-   "girls": 0
+   "schedule_pages": 4,
+   "opened": 4,
+   "shops_with_girls": 1,
+   "girls": 5
   }
  },
  "errors": [],
- "finished": "2026-12-20T09:24:10.576211+09:00",
+ "finished": "2026-12-21T09:40:27.294466+09:00",
  "shops": 145
 }
