@@ -1,10 +1,10 @@
 {
- "started": "2026-12-28T06:27:35.682938+09:00",
+ "started": "2026-12-28T20:26:18.761431+09:00",
  "steps": {
   "schedule_pages": 2,
-  "therapists": 482,
+  "therapists": 352,
   "kaishun_therapists": 67
  },
  "errors": [],
- "finished": "2026-12-28T06:29:13.989047+09:00"
+ "finished": "2026-12-28T20:27:51.328036+09:00"
 }
