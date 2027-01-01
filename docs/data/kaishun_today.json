@@ -1,27 +1,27 @@
 {
- "updated": "2027-01-01T10:41:25.591401+09:00",
+ "updated": "2027-01-01T20:00:27.330246+09:00",
  "therapists": [
+  {
+   "shop_id": "k-50270390",
+   "shop_name": "アドミsince2002立川デリヘル&Go To FANTASY東京本店",
+   "name": "かれん",
+   "age": 29,
+   "time": "21:40〜18:00",
+   "state": "later",
+   "now": false,
+   "img": "https://fuzoku-images.ranking-deli.jp/93525/351993/img1_20260916202436.jpg",
+   "url": "https://ranking-deli.jp/tokyo/area39/style2/4517/351993/"
+  },
   {
    "shop_id": "k-50270390",
    "shop_name": "アドミsince2002立川デリヘル&Go To FANTASY東京本店",
    "name": "まりあ",
    "age": 25,
    "time": "",
-   "state": "",
+   "state": "ended",
    "now": false,
    "img": "https://fuzoku-images.ranking-deli.jp/93525/6026798/img1_20261227160239.jpg",
    "url": "https://ranking-deli.jp/tokyo/area39/style2/4517/6026798/"
-  },
-  {
-   "shop_id": "k-50270390",
-   "shop_name": "アドミsince2002立川デリヘル&Go To FANTASY東京本店",
-   "name": "かれん",
-   "age": 29,
-   "time": "",
-   "state": "",
-   "now": false,
-   "img": "https://fuzoku-images.ranking-deli.jp/93525/351993/img1_20260916202436.jpg",
-   "url": "https://ranking-deli.jp/tokyo/area39/style2/4517/351993/"
   }
  ]
 }
